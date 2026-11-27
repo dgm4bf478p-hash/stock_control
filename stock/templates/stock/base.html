@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Қоймадағы тауар қалдығы</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: .5rem; text-align: left; }
+    .low { background: #fff3cd; }
+    .badge { color: #b00020; font-weight: 600; }
+    .errorlist { color: #b00020; padding-left: 1rem; }
+    nav a { margin-right: 1rem; }
+  </style>
+</head>
+<body>
+  <nav><a href="{% url 'product_list' %}">Тауарлар</a><a href="{% url 'product_create' %}">Тауар қосу</a></nav>
+  <hr>
+  {% block content %}{% endblock %}
+</body>
+</html>
